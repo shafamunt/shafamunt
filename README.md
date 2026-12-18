@@ -20,6 +20,5 @@ say hi on my [linkedin](https://www.linkedin.com/in/shafayetmuntasir) and check 
 ---
 
 ### now
-- lap-trigger daq on michigan's formula sae electric car
-- role-based school platform, 70+ users, row-level security
-- open to embedded and systems internships
+- ai HIL JBP
+- incoming Ford SCA
